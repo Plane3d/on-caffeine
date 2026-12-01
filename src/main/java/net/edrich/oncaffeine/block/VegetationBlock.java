@@ -23,6 +23,6 @@ public class VegetationBlock extends Block {
     @Override
     public boolean canPlaceAt(BlockState state, WorldView world, BlockPos pos) {
         return super.canPlaceAt(state, world, pos)
-                && !(world.getBlockState(pos.down(1)).isIn(ModTags.Blocks.CAFFEINE_FOLIAGE));
+                && (world.getBlockState(pos.down(1)).isIn(ModTags.Blocks.CAFFEINE_FOLIAGE));
     }
 }

@@ -29,11 +29,11 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.MUG_HERBAL_TEA)
                 .add(ModBlocks.MUG_HOT_WATER)
                 .add(Blocks.AIR);
-
         getOrCreateTagBuilder(ModTags.Blocks.CAFFEINE_FOLIAGE)
-                .add(ModBlocks.WILD_COFFEE)
-                .add(ModBlocks.WILD_TEA)
-                .add(Blocks.AIR);
+                .add(Blocks.DIRT)
+                .add(Blocks.COARSE_DIRT)
+                .add(Blocks.PODZOL)
+                .add(Blocks.GRASS_BLOCK);
         getOrCreateTagBuilder(BlockTags.PICKAXE_MINEABLE)
                 .add(ModBlocks.CLASSIC_COFFEE_MACHINE)
                 .add(ModBlocks.CLASSIC_TEA_KETTLE)
