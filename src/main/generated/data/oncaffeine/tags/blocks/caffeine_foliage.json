@@ -1,8 +1,9 @@
 {
   "replace": false,
   "values": [
-    "oncaffeine:wild_coffee",
-    "oncaffeine:wild_tea",
-    "minecraft:air"
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:podzol",
+    "minecraft:grass_block"
   ]
 }
